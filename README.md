@@ -14,3 +14,43 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# GestorPacientesPro
+
+Aplicación desarrollada en SwiftUI para la gestión de pacientes, notas clínicas, recordatorios y seguimiento médico.
+
+## Características
+
+- Gestión de pacientes
+- Historial clínico
+- Notas de evolución
+- Recordatorios
+- Calendario
+- Exportación PDF
+- Respaldo con GitHub
+- Arquitectura MVVM
+- Persistencia con Core Data
+
+## Tecnologías
+
+- SwiftUI
+- Core Data
+- UserNotifications
+- PDFKit
+- GitHub
+- Working Copy
+
+## Roadmap
+
+### Versión 1.0
+- Pacientes
+- Notas
+- Recordatorios
+
+### Versión 2.0
+- Calendario
+- Exportación PDF
+- Compartir expedientes
+
+### Versión 3.0
+- IA para resúmenes clínicos
+- Búsqueda inteligente
